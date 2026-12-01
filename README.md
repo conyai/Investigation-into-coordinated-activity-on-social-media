@@ -24,9 +24,11 @@ organic, and support each flag with measurable indicators.
 - `figures/`: charts used in the report
 
 ## Structure
+```
 ├── data/
 ├── figures/
 ├── output/
 ├── report/
 ├── README.md
 └── trementum.ipynb
+```
