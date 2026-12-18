@@ -1,0 +1,14 @@
+# Python packages for trementum_clean.ipynb
+# Tested with Python 3.12, numpy 2.5, pandas 3.0, scikit-learn 1.9, scipy 1.18,
+# matplotlib 3.11, statsmodels 0.15.
+
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.9        # boxplot(tick_labels=...) needs 3.9 or newer
+statsmodels>=0.14      # only used to check my own Benjamini-Hochberg function
+
+# to run the notebook
+jupyterlab>=4.0
+ipykernel>=6.0
