@@ -1,0 +1,39 @@
+user_id,user_name,tier,n_ind,I1,I2,I3,I4,I5,I6,supporting_evidence,n_posts,tpl_share,bulk300,med_eng,dup_share,n_artifact,total_views,total_eng
+61556185213136,Hujjatul Islam Sharif,None,0,False,False,False,False,False,False,,10,0.1,0.0,77.0,0.5,0,15931,956
+61560018377359,Fatima Ali Iran,Medium,3,True,False,False,True,True,False,"reuses cross-account template text; high volume, almost no audience; heavy self-repetition",29,0.4482758620689655,0.14285714285714285,0.0,0.7241379310344828,0,178,10
+61560375486672,Sara Ali Irani,Weak,1,False,False,False,False,True,False,heavy self-repetition,32,0.17857142857142858,0.22580645161290322,10008.5,0.65625,0,973415,346539
+61573018645956,Rival Rifqy Aditiya,None,0,False,False,False,False,False,False,,37,0.0,0.0,43.0,0.0,0,3094873,99745
+61574195876711,Iran Iran,Weak,1,True,False,False,False,False,False,reuses cross-account template text,50,0.8260869565217391,0.20408163265306123,289.0,0.16000000000000003,0,401230,141083
+61576771233174,Pakistan Cricket  Sarcasm,Weak,1,True,False,False,False,False,False,reuses cross-account template text,34,0.896551724137931,0.030303030303030304,3563.0,0.3529411764705882,0,1109765,173575
+61576802285140,Saqi Jan 804 Reaction,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,72,0.6666666666666666,0.11267605633802817,1361.0,0.7083333333333333,0,1141316,367672
+61578243714747,Kerangka Logika,None,0,False,False,False,False,False,False,,1,0.0,,0.0,0.0,0,9,0
+61579198468885,𝐓𝐡𝐞 𝐇𝐮𝐦𝐚𝐧,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,71,0.8428571428571429,0.08571428571428572,17726.0,0.8309859154929577,0,14712885,2099944
+61580846113108,Iran Military,None,0,False,False,False,False,False,False,,1,0.0,,11.0,0.0,0,182,11
+61581583675895,USAMilitary,Weak,1,False,False,False,True,False,False,"high volume, almost no audience",63,0.0,0.20967741935483872,4.0,0.04761904761904767,0,144303,10165
+61582253693762,Iranairforcepower,Weak,1,False,False,True,False,False,False,bulk posting (>=30% of pauses <=5 min),19,0.0,0.3888888888888889,930.0,0.7894736842105263,0,227067,99892
+61583577205853,Eshal Zehrafatima,Weak,1,True,False,False,False,False,False,reuses cross-account template text,31,0.5161290322580645,0.13333333333333333,511.0,0.06451612903225812,0,321803,111085
+61583585522130,Pᴀʀɪsᴀ Fᴀʟᴄᴏɴ,Medium,3,False,False,True,True,True,False,"bulk posting (>=30% of pauses <=5 min); high volume, almost no audience; heavy self-repetition",33,0.10714285714285714,0.6875,2.0,0.7575757575757576,0,1780,215
+61583705692879,lran,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,26,0.8846153846153846,0.0,18774.0,0.6538461538461539,0,3222933,935579
+61584153261762,Fighter.02,Medium,3,True,False,True,True,False,False,"reuses cross-account template text; bulk posting (>=30% of pauses <=5 min); high volume, almost no audience",11,1.0,0.5,0.0,0.7272727272727273,0,28,0
+61584323251412,loveypenny,Medium,3,True,False,True,False,True,False,reuses cross-account template text; bulk posting (>=30% of pauses <=5 min); heavy self-repetition,75,0.8275862068965517,0.6891891891891891,433.0,0.5866666666666667,0,509665,140400
+61584638226745,DL SADU CS LIVE,None,0,False,False,False,False,False,False,,4,0.0,0.0,57.5,0.5,0,4030,215
+61584868731929,Zahra Kashmir,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,64,0.7959183673469388,0.0,28757.0,0.59375,0,8114995,2121154
+61584873298978,Manzoor Ahmed,None,0,False,False,False,False,False,False,,5,0.2,0.0,33.0,0.0,0,4608,321
+61585006970215,Dananmore,None,0,False,False,False,False,False,False,,3,1.0,0.5,0.0,0.0,0,8,0
+61585044202378,The girl,None,0,False,False,False,False,False,False,,2,1.0,0.0,5.5,0.0,0,200,11
+61585482059771,Babar Ali,None,0,False,False,False,False,False,False,,5,0.6,0.0,142.0,0.0,0,1366,680
+61585742410795,ViralAi,None,0,False,False,False,False,False,False,,1,1.0,,0.0,0.0,0,2,0
+61586004731389,Stoic Habits,Medium,3,True,True,False,False,True,False,reuses cross-account template text; near-simultaneous duplicates with another account; heavy self-repetition,27,0.96,0.2692307692307692,2348.0,0.8148148148148149,0,2205198,124906
+61586255042680,Viral Army 01,Strong,6,True,True,True,True,True,True,"reuses cross-account template text; near-simultaneous duplicates with another account; bulk posting (>=30% of pauses <=5 min); high volume, almost no audience; heavy self-repetition; automation placeholder text",162,0.7288135593220338,0.6086956521739131,12.0,0.5123456790123457,11,154464,35840
+61586361363940,Iran military insight,None,0,False,False,False,False,False,False,,19,0.0,0.2777777777777778,114.0,0.0,0,948498,40693
+61586434711295,Redline Reels,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,30,0.9333333333333333,0.0,10974.0,0.8333333333333334,0,3567064,512250
+61587845253515,Iran Military,Weak,2,False,False,True,True,False,False,"bulk posting (>=30% of pauses <=5 min); high volume, almost no audience",53,0.06666666666666667,0.40384615384615385,9.0,0.018867924528301883,0,95674,2044
+61587957877549,ABU BILAL,None,0,False,False,False,False,False,False,,1,1.0,,25.0,0.0,0,1306,25
+61588432720498,মুহাম্মদ  অফিসিয়াল,None,0,False,False,False,False,False,False,,1,0.0,,1.0,0.0,0,3,1
+100002648296428,Moh Ismail,None,0,False,False,False,False,False,False,,73,0.0,0.0,7182.0,0.04109589041095896,0,4646476,738405
+100039247248001,Aabrar Khan,None,0,False,False,False,False,False,False,,3,0.6666666666666666,0.5,23.0,0.0,0,1082,70
+100066953965286,Build Again,None,0,False,False,False,False,False,False,,10,0.0,0.1111111111111111,1067.5,0.0,0,1011657,22766
+100083575360488,Mujahid,None,0,False,False,False,False,False,False,,7,0.0,0.16666666666666666,2.0,0.0,0,286,22
+100087787507574,Jet Diva,Weak,1,True,False,False,False,False,False,reuses cross-account template text,32,0.6956521739130435,0.0,7021.0,0.3125,0,2601690,558809
+100088772400808,Nur Hayati Yanti,None,0,False,False,False,False,False,False,,32,0.0,0.0,55.5,0.0,0,312331,12745
+100094186855223,Tipu Sultan,None,0,False,False,False,False,False,False,,3,0.5,0.0,2.0,0.0,0,176,5

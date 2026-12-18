@@ -1,0 +1,20 @@
+user_id,user_name,tier,n_ind,I1,I2,I3,I4,I5,I6,supporting_evidence,n_posts,tpl_share,bulk300,med_eng,dup_share,n_artifact,total_views,total_eng
+61586255042680,Viral Army 01,Strong,6,True,True,True,True,True,True,"reuses cross-account template text; near-simultaneous duplicates with another account; bulk posting (>=30% of pauses <=5 min); high volume, almost no audience; heavy self-repetition; automation placeholder text",162,0.729,0.609,12.0,0.512,11,154464,35840
+61584323251412,loveypenny,Medium,3,True,False,True,False,True,False,reuses cross-account template text; bulk posting (>=30% of pauses <=5 min); heavy self-repetition,75,0.828,0.689,433.0,0.587,0,509665,140400
+61583585522130,Pᴀʀɪsᴀ Fᴀʟᴄᴏɴ,Medium,3,False,False,True,True,True,False,"bulk posting (>=30% of pauses <=5 min); high volume, almost no audience; heavy self-repetition",33,0.107,0.688,2.0,0.758,0,1780,215
+61560018377359,Fatima Ali Iran,Medium,3,True,False,False,True,True,False,"reuses cross-account template text; high volume, almost no audience; heavy self-repetition",29,0.448,0.143,0.0,0.724,0,178,10
+61586004731389,Stoic Habits,Medium,3,True,True,False,False,True,False,reuses cross-account template text; near-simultaneous duplicates with another account; heavy self-repetition,27,0.96,0.269,2348.0,0.815,0,2205198,124906
+61584153261762,Fighter.02,Medium,3,True,False,True,True,False,False,"reuses cross-account template text; bulk posting (>=30% of pauses <=5 min); high volume, almost no audience",11,1.0,0.5,0.0,0.727,0,28,0
+61576802285140,Saqi Jan 804 Reaction,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,72,0.667,0.113,1361.0,0.708,0,1141316,367672
+61579198468885,𝐓𝐡𝐞 𝐇𝐮𝐦𝐚𝐧,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,71,0.843,0.086,17726.0,0.831,0,14712885,2099944
+61584868731929,Zahra Kashmir,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,64,0.796,0.0,28757.0,0.594,0,8114995,2121154
+61587845253515,Iran Military,Weak,2,False,False,True,True,False,False,"bulk posting (>=30% of pauses <=5 min); high volume, almost no audience",53,0.067,0.404,9.0,0.019,0,95674,2044
+61586434711295,Redline Reels,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,30,0.933,0.0,10974.0,0.833,0,3567064,512250
+61583705692879,lran,Weak,2,True,False,False,False,True,False,reuses cross-account template text; heavy self-repetition,26,0.885,0.0,18774.0,0.654,0,3222933,935579
+61581583675895,USAMilitary,Weak,1,False,False,False,True,False,False,"high volume, almost no audience",63,0.0,0.21,4.0,0.048,0,144303,10165
+61574195876711,Iran Iran,Weak,1,True,False,False,False,False,False,reuses cross-account template text,50,0.826,0.204,289.0,0.16,0,401230,141083
+61576771233174,Pakistan Cricket  Sarcasm,Weak,1,True,False,False,False,False,False,reuses cross-account template text,34,0.897,0.03,3563.0,0.353,0,1109765,173575
+61560375486672,Sara Ali Irani,Weak,1,False,False,False,False,True,False,heavy self-repetition,32,0.179,0.226,10008.5,0.656,0,973415,346539
+100087787507574,Jet Diva,Weak,1,True,False,False,False,False,False,reuses cross-account template text,32,0.696,0.0,7021.0,0.312,0,2601690,558809
+61583577205853,Eshal Zehrafatima,Weak,1,True,False,False,False,False,False,reuses cross-account template text,31,0.516,0.133,511.0,0.065,0,321803,111085
+61582253693762,Iranairforcepower,Weak,1,False,False,True,False,False,False,bulk posting (>=30% of pauses <=5 min),19,0.0,0.389,930.0,0.789,0,227067,99892
