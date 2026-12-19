@@ -1,4 +1,4 @@
-# Python packages for trementum_clean.ipynb
+# Python packages for trementum.ipynb
 # Tested with Python 3.12, numpy 2.5, pandas 3.0, scikit-learn 1.9, scipy 1.18,
 # matplotlib 3.11, statsmodels 0.15.
 
