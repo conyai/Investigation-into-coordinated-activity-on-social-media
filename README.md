@@ -21,9 +21,56 @@ The goal is to find out whether accounts behave in a coordinated way, support ev
 5. **Account scoring:** six yes/no indicators (template reuse, near-simultaneous duplicates, bulk posting, volume without audience, self-repetition, automation placeholder) give the tiers Strong, Medium, Weak and Unflagged; thresholds are checked for sensitivity.
 6. **Content and scale:** keyword-based themes; shares of posts, views and engagement per tier, concentration of reach (Gini) and the slogan's footprint.
 
-## Data
+# Data description
 
-`data/posts.csv`: posts with account IDs, timestamps and engagement metrics. The file is not included in the repository; place it in `data/` before running the notebook.
+The analysis uses one file, `posts.csv`, which is **not included in this repository**: the dataset was provided separately and is not mine to redistribute. To run the notebook, place the file at `data/posts.csv` (the folder is listed in `.gitignore`). No rows of the data are copied into this repository.
+
+## Overview
+
+| | |
+|---|---|
+| Content | public Facebook posts about Iran, collected by a research team |
+| Rows | 1,132 posts (one row per post, no duplicate URLs) |
+| Accounts | 38 pages/profiles (1 to 162 posts each, median 26.5) |
+| Period | 17 Jan 2026 to 21 Mar 2026 (most posts from March) |
+| Format | CSV, 14 columns |
+| Post types | 93.6% reels (video), the rest other post types |
+
+## Columns
+
+| Column | Type | Description and notes |
+|---|---|---|
+| `User ID` | integer | ID of the posting page/profile; the account key used throughout |
+| `User Name` | text | display name; some names use stylised Unicode letters or look-alike characters |
+| `User URL` | text | link to the page/profile (not used) |
+| `Post ID` | float | loses precision when read as a number, so it is **not** used as a key |
+| `Post URL` | text | unique link to the post; `/reel/` in the link marks a reel |
+| `Text` | text | caption with hashtags and emoji; 20 posts have no text; some captions contain tool placeholder text |
+| `Post Created Time` | datetime | publication time; **no time zone is given** |
+| `Comments Count` | integer | number of comments (median 15, max 13,862) |
+| `Share Count` | integer | number of shares (median 16, max 18,101) |
+| `Reaction Total Count` | integer | total reactions (median 235.5, max 242,764); equals the sum of the `Reactions` field in every row |
+| `Reactions` | JSON text | counts per reaction type (Like, Love, Wow, Care, Haha, Sad, Angry); `{}` in 67 posts |
+| `Video View Count` | integer | video views; 0 for non-video posts (median 1,071, max 1.6 million) |
+| `Play Count` | integer | video plays; higher than views |
+| `Video Post View` | integer | views as recorded for the post; equals `Video View Count` in 92.6% of rows (the notebook uses `Video View Count`) |
+
+## Things to know before interpreting results
+
+- The collection method is unknown (for example keyword search), so the sample may not represent the whole conversation.
+- There is no account metadata: creation date, followers, admins or country.
+- Views exist only for videos, so reach figures describe video posts.
+- Engagement counts were recorded once, at collection time.
+
+## Columns added in the notebook
+
+| Column | Meaning |
+|---|---|
+| `norm` | cleaned text (no hashtags, emoji or punctuation; lower case) |
+| `eng` | reactions + comments + shares |
+| `group` | template group of similar texts |
+| `theme` | keyword-based content theme |
+| `tier` | account tier from the indicator score (Strong, Medium, Weak, Unflagged) |.
 
 ## Outputs
 
