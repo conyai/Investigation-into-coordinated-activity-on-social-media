@@ -23,7 +23,7 @@ The goal is to find out whether accounts behave in a coordinated way, support ev
 
 # Data description
 
-The analysis uses one file, `posts.csv`, which is **not included in this repository**: the dataset was provided separately and is not mine to redistribute. To run the notebook, place the file at `data/posts.csv` (the folder is listed in `.gitignore`). No rows of the data are copied into this repository.
+The analysis uses one file, `posts.csv`.
 
 ## Overview
 
